@@ -454,4 +454,7 @@ truncates page when Bio is open to window height, unless more is required to dis
     {
         gap:0;
     }
+    #monogram {
+        display: none;
+    }
 }
