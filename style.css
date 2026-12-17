@@ -95,6 +95,13 @@
     mix-blend-mode: multiply;
 }
 
+#monogram {
+    width: 50px;
+    position: fixed;
+    bottom: var(--Section-Padding, 35px);
+    left: var(--Section-Padding, 35px);
+}
+
 html {
     background-color: var(--dark);
 
