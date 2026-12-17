@@ -96,7 +96,7 @@
 }
 
 #monogram {
-    width: 50px;
+    width: 40px;
     position: fixed;
     bottom: var(--Section-Padding, 35px);
     left: var(--Section-Padding, 35px);
